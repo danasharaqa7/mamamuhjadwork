@@ -1,0 +1,2 @@
+### Get Single Product Details by ID
+GET http://144.91.95.252:8000/auth/products/1/

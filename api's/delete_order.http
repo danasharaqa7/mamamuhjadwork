@@ -1,0 +1,3 @@
+### Delete Order by ID
+DELETE http://144.91.95.252:8000/auth/orders/2/delete/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUxOTE0NjAxLCJpYXQiOjE3NTE2NTU0MDEsImp0aSI6IjNhZWI4YzIxMzdkYTQ3MjE4MDI4NmVhOGYzNGQ1OTJiIiwidXNlcl9pZCI6MzB9.lSDukulQ1EFfI3hHRRvmI2p7KNegxEQGhvrkCNwusaQ

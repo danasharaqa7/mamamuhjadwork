@@ -1,0 +1,8 @@
+### Start Chat Session with Specialist Doctor
+POST http://144.91.95.252:8000/chat/start/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUxOTY1OTUzLCJpYXQiOjE3NTE3MDY3NTMsImp0aSI6IjZmZGM1ZjU0Y2JlODQxMmU4ZWRlMWUxN2Q5OTFlNjliIiwidXNlcl9pZCI6MzB9.bWdie6D5e-kxFlHtkXmZONOB7TXjbVy_yxZshRwT2_4
+Content-Type: application/json
+
+{
+  "doctor_id": 15
+}

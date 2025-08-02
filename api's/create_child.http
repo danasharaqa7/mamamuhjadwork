@@ -1,0 +1,14 @@
+### Create a Child
+POST http://8e78-1-179-78-138.ngrok-free.app/accounts/children/create/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUyMDk5NTU2LCJpYXQiOjE3NTE4NDAzNTYsImp0aSI6IjMzN2EyZGVhOGIxYTRmY2ZhYThlYjM3ZjY3YTc2MTk0IiwidXNlcl9pZCI6MzR9.nAuXhAZAcuY8YSbAdAltkXl9apcGs_LlovO41cAzcLY
+Content-Type: application/json
+
+{
+  "name": "yousef",
+  "gender": "ذكر",
+  "birth_date": "2021-06-30",
+  "weight_kg": 15,
+  "height_cm": 95.0,
+  "blood_type": "A+",
+  "special_condition": false
+}

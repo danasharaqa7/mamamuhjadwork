@@ -1,0 +1,9 @@
+### Submit Experience Post
+POST http://144.91.95.252:8000/experience/create/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUxOTYyODExLCJpYXQiOjE3NTE3MDM2MTEsImp0aSI6ImY5MWNiODZkOGM4NDQzNGJiN2FlNGViMjQxYTUyMTZlIiwidXNlcl9pZCI6MzB9.JL8IJmGf8Hoq7xhQ5ca_WQ7LKaZFwrA6hcUdjbNOyDY
+Content-Type: application/json
+
+{
+  "title": "My baby’s first smile",
+  "content": "It was one of the most beautiful moments of motherhood. I’ll never forget it."
+}

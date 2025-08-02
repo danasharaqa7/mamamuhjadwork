@@ -1,0 +1,8 @@
+### 🔐 Login (تسجيل الدخول)
+POST http://144.91.95.252:8000/auth/login/
+Content-Type: application/json
+
+{
+  "username": "mustafa",
+  "password": "mustafa123"
+}

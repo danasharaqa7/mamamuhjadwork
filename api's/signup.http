@@ -1,0 +1,12 @@
+### 🔹 Sign Up (إنشاء حساب)
+POST http://144.91.95.252:8000/auth/signup/
+Content-Type: application/json
+
+{
+  "username": "mustafa",
+  "email": "sanad.resto@gmail.com",
+  "password": "mustafa123",
+  "first_name": "mustafa",
+  "last_name": "3tmawi",
+  "role": "USER"
+}

@@ -1,0 +1,14 @@
+### Update Child Information
+PUT http://144.91.95.252:8000/accounts/children/25/update/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUxOTE0NjAxLCJpYXQiOjE3NTE2NTU0MDEsImp0aSI6IjNhZWI4YzIxMzdkYTQ3MjE4MDI4NmVhOGYzNGQ1OTJiIiwidXNlcl9pZCI6MzB9.lSDukulQ1EFfI3hHRRvmI2p7KNegxEQGhvrkCNwusaQ
+Content-Type: application/json
+
+{
+  "name": "yousef",
+  "gender": "أنثى",
+  "birth_date": "2025-06-29",
+  "weight_kg": 14.0,
+  "height_cm": 96.5,
+  "blood_type": "A+",
+  "special_condition": true
+}

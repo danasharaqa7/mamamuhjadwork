@@ -1,0 +1,3 @@
+### Get Single Article
+GET http://144.91.95.252:8000/library/articles/1/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUyNzI0OTQ3LCJpYXQiOjE3NTI0NjU3NDcsImp0aSI6ImY4YzU3MjQzNWRmNDQ2NjA5YjU4NTczNTE5N2Y3Y2Y1IiwidXNlcl9pZCI6Mzh9.fzB9eK_KuZqakcxZ15MyTciI07T5TeD7Mt8_wFZ-oJU

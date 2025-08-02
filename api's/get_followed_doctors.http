@@ -1,0 +1,3 @@
+### Get Followed Doctors
+GET http://65b8-1-179-78-138.ngrok-free.app/consultations/followed/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUyMDkyOTYwLCJpYXQiOjE3NTE4MzM3NjAsImp0aSI6IjkyYjc1NzQxZjNiMDQ0OWFhYTkxMjFjYTJlNjlhNWRiIiwidXNlcl9pZCI6MzR9.TxTa6DDBIVzL4aTHbD5Tjt0QD3sVL_YRhFx0QOkduYE

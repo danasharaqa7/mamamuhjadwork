@@ -1,0 +1,9 @@
+### Send OTP Code to Email
+POST http://144.91.95.252:8000/auth/send-reset-code/
+Content-Type: application/json
+
+{
+  "email": "hektoriix@gmail.com"
+}
+
+

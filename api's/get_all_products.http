@@ -1,0 +1,2 @@
+### Get All Available Products
+GET http://144.91.95.252:8000/auth/products/

@@ -1,0 +1,10 @@
+### Rate a Doctor
+POST https://65b8-1-179-78-138.ngrok-free.app/accounts/doctors/rate/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUyMDUwMjk4LCJpYXQiOjE3NTE3OTEwOTgsImp0aSI6IjA5ODZlZjQzODNjZTQ0NWY5MjVjMTZhZjRiZTU3MmIzIiwidXNlcl9pZCI6MzR9.ivchMy10lAL87hUa4EcSXsgve7_MnjhTTbydTjBekhk
+Content-Type: application/json
+
+{
+  "doctor": 15,
+  "rating": 4.5,
+  "comment": "طبيب ممتاز ومريح بالتعامل"
+}

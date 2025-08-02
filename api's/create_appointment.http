@@ -1,0 +1,10 @@
+### Create Appointment 
+POST http://144.91.95.252:8000/consultations/appointments/create/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzUyNTE1ODkxLCJpYXQiOjE3NTIyNTY2OTEsImp0aSI6ImU3NmU4YzYzNDFjNjRlZmZhM2UxMzJmNGNmYzIzODNkIiwidXNlcl9pZCI6Mzl9.fGpMVnowBxwOBXia4MPLPyir5mI_9A1jQVMPa9vDZ7E
+Content-Type: application/json
+
+{
+  "doctor": 14,
+  "date": "2025-07-16",
+  "time": "9:00"
+}
