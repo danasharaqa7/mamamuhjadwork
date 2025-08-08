@@ -1,5 +1,6 @@
 import 'package:equatable/equatable.dart';
 
+//
 // Enum for Appointment Status for type safety
 enum AppointmentStatus {
   upcoming,
@@ -32,15 +33,15 @@ class AppointmentInfoModel extends Equatable {
 
   @override
   List<Object?> get props => [
-    id,
-    doctorName,
-    specialty,
-    startDateTime,
-    endDateTime,
-    avatarAsset,
-    isOnline,
-    status,
-  ];
+        id,
+        doctorName,
+        specialty,
+        startDateTime,
+        endDateTime,
+        avatarAsset,
+        isOnline,
+        status,
+      ];
 
   // Factory constructor for creating a new AppointmentInfoModel instance from a map (JSON)
   factory AppointmentInfoModel.fromJson(Map<String, dynamic> json) {
